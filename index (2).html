@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hublex – GESTION VIDEO</title>
+<style>
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f8fb;
+  color: #111;
+  margin: 0;
+  padding: 0;
+  overflow-x: auto;
+  line-height: 1.55;
+}
+
+header {
+  text-align: center;
+  background-color: #e8f2f8;
+  border-bottom: 2px solid #005f8f;
+  padding: 15px;
+}
+header h1 { color: #003953; font-size: 22px; margin: 0; }
+header h2 { color: #005f8f; font-size: 16px; margin: 4px 0 0; font-weight: 500; }
+
+.tree-container { position: relative; padding: 40px 10px; }
+.tree { display: flex; justify-content: center; align-items: flex-start; flex-wrap: nowrap; gap: 20px; }
+
+.branch {
+  flex: 0 0 240px;
+  background: #fff;
+  border: 1.8px solid #005f8f;
+  border-radius: 8px;
+  padding: 10px 12px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  font-size: 13px;
+  line-height: 1.45;
+}
+.branch:first-of-type { flex: 0 0 300px; }
+.branch h2 {
+  color: #003953;
+  font-size: 15px;
+  border-bottom: 2px solid #005f8f;
+  padding-bottom: 4px;
+  margin-bottom: 8px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.branch ul { list-style: none; padding-left: 20px; margin: 0; position: relative; }
+.branch li { position: relative; padding-left: 20px; margin: 6px 0; }
+.branch li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 12px;
+  height: 2px;
+  background: #007acc;
+}
+.branch li::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  top: 6px;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 6px solid #007acc;
+}
+.branch li ul li::after { border-left-color: #66aadd; }
+
+.branch li strong { color: #004d73; }
+.branch li strong.orange { color: #d35400; font-weight: 600; }
+.branch li strong.blue { color: #005f8f; font-weight: 600; }
+
+/* INTERACTIF */
+.toggle { cursor: pointer; }
+.collapsible {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+.collapsible.open { max-height: 2000px; }
+.toggle::after { content: " ▼"; font-size: 10px; }
+.toggle.open::after { content: " ▲"; }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Hublex – Bibliothèque : Gamme de montage vidéo</h1>
+  <h2>Fichier : GESTION VIDEO</h2>
+</header>
+
+<div class="tree-container">
+  <div class="tree">
+
+    <!-- Bloc 1 -->
+    <div class="branch">
+      <h2>1. Outils de gestion</h2>
+      <ul>
+        <li><strong class="orange toggle">DAM professionnels</strong>
+          <ul class="collapsible open">
+            <li>Pics.io
+              <ul>
+                <li><strong class="blue toggle">Tags proposés</strong>
+                  <ul class="collapsible open">
+                    <li>Produit</li>
+                    <li>Phase / Ensemble / Sous-Ensemble</li>
+                    <li>Type : Prod / SAV / Conf</li>
+                    <li>Version</li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li><strong class="orange toggle">Plateformes vidéo</strong>
+          <ul class="collapsible open">
+            <li>Vimeo Enterprise
+              <ul>
+                <li><strong class="blue toggle">Lecture et diffusion</strong>
+                  <ul class="collapsible open">
+                    <li>Streaming fluide sans téléchargement</li>
+                    <li>Partage sécurisé</li>
+                    <li>Contrôle des accès</li>
+                    <li>Playlists et dossiers</li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li><strong class="orange toggle">Solutions simples / Cloud</strong>
+          <ul class="collapsible open">
+            <li>Google Drive + Google Sheets
+              <ul>
+                <li>Suivi des vidéos par lien Drive</li>
+                <li>Tableau de référence pour les versions</li>
+                <li>Collaboration et commentaires intégrés</li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Bloc 2 -->
+    <div class="branch">
+      <h2>2. Montage & Production vidéo</h2>
+      <ul>
+        <li><strong class="orange toggle">DRVA</strong>
+          <ul class="collapsible open">
+            <li><strong class="blue toggle">Phase 1 : Préparation</strong>
+              <ul class="collapsible open">
+                <li>Preparation_DRVA_Barre_de_Commande_Phase01_V1_02022026.mp4</li>
+                <li>Preparation_DRVA_Barre_de_Commande_Phase02_V1_02022026.mp4</li>
+              </ul>
+            </li>
+            <li><strong class="blue toggle">Phase 2 : Assemblage</strong>
+              <ul class="collapsible open">
+                <li>Montage_DRVA_Phase01_Barre_de_Commande_V1_02022026.mp4</li>
+                <li>Montage_DRVA_Phase02_Barre_de_Commande_V1_02022026.mp4</li>
+              </ul>
+            </li>
+            <li><strong class="blue toggle">Phase 3 : Contrôle</strong>
+              <ul class="collapsible open">
+                <li>Controle_DRVA_Barre_de_Commande_V1_02022026.mp4</li>
+              </ul>
+            </li>
+            <li><strong class="blue toggle">Phase 4 : Conformité</strong>
+              <ul class="collapsible open">
+                <li>Conformite_DRVA_Barre_de_Commande_V1_02022026.mp4</li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li><strong class="orange toggle">MNP</strong>
+          <ul class="collapsible open">
+            <li><strong class="blue toggle">Phase 1 : Préparation</strong>
+              <ul class="collapsible open">
+                <li>Preparation_MNP_Guidon_Phase01_V1_03022026.mp4</li>
+                <li>Preparation_MNP_Guidon_Phase02_V1_03022026.mp4</li>
+              </ul>
+            </li>
+            <li><strong class="blue toggle">Phase 2 : Assemblage</strong>
+              <ul class="collapsible open">
+                <li>Montage_MNP_Guidon_Phase01_V1_03022026.mp4</li>
+                <li>Montage_MNP_Guidon_Phase02_V1_03022026.mp4</li>
+              </ul>
+            </li>
+            <li><strong class="blue toggle">Phase 3 : Contrôle</strong>
+              <ul class="collapsible open">
+                <li>Controle_MNP_Guidon_V1_03022026.mp4</li>
+              </ul>
+            </li>
+            <li><strong class="blue toggle">Phase 4 : Conformité</strong>
+              <ul class="collapsible open">
+                <li>Conformite_MNP_Guidon_V1_03022026.mp4</li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li><strong class="orange toggle">Autre produit</strong>
+          <ul class="collapsible open">
+            <!-- Structure complète ajoutée -->
+            <li><strong class="blue toggle">Phase 1 : Préparation</strong>
+              <ul class="collapsible open">
+                <li>Preparation_AUTRE_Produit_Phase01_V1_03022026.mp4</li>
+                <li>Preparation_AUTRE_Produit_Phase02_V1_03022026.mp4</li>
+              </ul>
+            </li>
+            <li><strong class="blue toggle">Phase 2 : Assemblage</strong>
+              <ul class="collapsible open">
+                <li>Montage_AUTRE_Produit_Phase01_V1_03022026.mp4</li>
+                <li>Montage_AUTRE_Produit_Phase02_V1_03022026.mp4</li>
+              </ul>
+            </li>
+            <li><strong class="blue toggle">Phase 3 : Contrôle</strong>
+              <ul class="collapsible open">
+                <li>Controle_AUTRE_Produit_V1_03022026.mp4</li>
+              </ul>
+            </li>
+            <li><strong class="blue toggle">Phase 4 : Conformité</strong>
+              <ul class="collapsible open">
+                <li>Conformite_AUTRE_Produit_V1_03022026.mp4</li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Bloc 3 SAV - MAINTENANT INTERACTIF -->
+    <div class="branch">
+      <h2>3. SAV</h2>
+      <ul>
+        <li><strong class="orange toggle">DRVA</strong>
+          <ul class="collapsible open">
+            <li>SAV_DRVA_Barre_de_Commande_V1_04022026.mp4</li>
+            <li><strong class="blue toggle">SAV_Handle_CAN</strong>
+              <ul class="collapsible open">
+                <li>SAV_DRVA_Handle_CAN_Horizontal_V1_04022026.mp4</li>
+                <li>SAV_DRVA_Handle_CAN_Vertical_V1_04022026.mp4</li>
+              </ul>
+            </li>
+            <li>SAV_DRVA_Mot_CTRL_V1_04022026.mp4</li>
+          </ul>
+        </li>
+        <li><strong class="orange toggle">MNP</strong>
+          <ul class="collapsible open">
+            <li>SAV_MNP_Mot_CTRL_V1_04022026.mp4</li>
+            <li>SAV_MNP_Chassis_V1_04022026.mp4</li>
+          </ul>
+        </li>
+        <li><strong class="orange toggle">SAFETY</strong>
+          <ul class="collapsible open">
+            <li>SAV_Safety_Box_V1_04022026.mp4</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Bloc 4 Conformité - MAINTENANT INTERACTIF -->
+    <div class="branch">
+      <h2>4. Conformité – Bancs de test</h2>
+      <ul>
+        <li><strong class="orange toggle">DRVA</strong>
+          <ul class="collapsible open">
+            <li>CONF_DRVA_Barre_de_Commande_V1_04022026.mp4</li>
+            <li>CONF_DRVA_Mot_CTRLV1_04022026.mp4</li>
+            <li><strong class="blue toggle">CONF_DRVA_Handle_CAN</strong>
+              <ul class="collapsible open">
+                <li>CONF_DRVA_Handle_CAN_Horizontal_V1_04022026.mp4</li>
+                <li>CONF_DRVA_Handle_CAN_Vertical_V1_04022026.mp4</li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li><strong class="orange toggle">MNP</strong>
+          <ul class="collapsible open">
+            <li>CONF_MNP_Guidon_V1_04022026.mp4</li>
+            <li>CONF_MNP_Chassis_V1_04022026.mp4</li>
+            <li>CONF_MNP_Mot_Roues_CTRL_V1_04022026.mp4</li>
+            <li>CONF_MNP_Klaxon_V1_04022026.mp4</li>
+          </ul>
+        </li>
+        <li><strong class="orange toggle">SAFETY</strong>
+          <ul class="collapsible open">
+            <li>CONF_Safety_Box_V1_04022026.mp4</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<script>
+document.querySelectorAll('.toggle').forEach(function(title) {
+  title.addEventListener('click', function() {
+    const nextUl = title.parentElement.querySelector('ul');
+    if (nextUl) {
+      nextUl.classList.toggle('open');
+      title.classList.toggle('open');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
+
